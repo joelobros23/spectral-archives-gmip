@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haunting Management | The Afterlife Ledger</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Spectral:ital,wght@0,300;0,600;1,300&display=swap');
+        body { font-family: 'Spectral', serif; }
+        h1, h2, h3, .nav-font { font-family: 'Cinzel', serif; }
+        .glass { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(10px); }
+        .ethereal-glow:hover { box-shadow: 0 0 15px rgba(139, 92, 246, 0.5); }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200 min-h-screen">
+
+    <nav class="sticky top-0 z-50 glass border-b border-slate-800 p-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <span class="nav-font text-xl font-bold tracking-widest text-indigo-400 uppercase">Afterlife Ledger</span>
+            <div class="space-x-8">
+                <a href="index.html" class="nav-font hover:text-indigo-400 transition-colors">Threshold</a>
+                <a href="memoirs.html" class="nav-font hover:text-indigo-400 transition-colors">Memoirs</a>
+                <a href="hauntings.html" class="nav-font text-indigo-400 transition-colors border-b border-indigo-400">Hauntings</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-96 overflow-hidden flex items-center justify-center">
+        <img src="https://images.pexels.com/photos/35719475/pexels-photo-35719475.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Ethereal Statue" class="absolute w-full h-full object-cover opacity-40">
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4 drop-shadow-lg">Haunting Logistics</h1>
+            <p class="text-xl italic text-slate-400">Coordination for the restless spirit in a modern world.</p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-16">
+        
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold mb-8 border-l-4 border-indigo-600 pl-4 uppercase tracking-wider">Active Manifestations</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-slate-900 border border-slate-800 rounded-lg overflow-hidden ethereal-glow transition-all">
+                    <img src="https://images.pexels.com/photos/13061420/pexels-photo-13061420.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full h-48 object-cover opacity-60">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">The Whispering Grove</h3>
+                        <p class="text-sm text-slate-400 mb-4">Current Resident: Elara Vane</p>
+                        <span class="px-2 py-1 bg-green-900/30 text-green-400 text-xs rounded border border-green-800">LOW POLTERGEIST ACTIVITY</span>
+                    </div>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 rounded-lg overflow-hidden ethereal-glow transition-all">
+                    <img src="https://images.pexels.com/photos/33705332/pexels-photo-33705332.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full h-48 object-cover opacity-60">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Sanctum of Echoes</h3>
+                        <p class="text-sm text-slate-400 mb-4">Current Resident: Brother Thomas</p>
+                        <span class="px-2 py-1 bg-red-900/30 text-red-400 text-xs rounded border border-red-800">HIGH SPECTRAL RESONANCE</span>
+                    </div>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 rounded-lg overflow-hidden ethereal-glow transition-all">
+                    <img src="https://images.pexels.com/photos/4398226/pexels-photo-4398226.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full h-48 object-cover opacity-60">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">The Gilded Attic</h3>
+                        <p class="text-sm text-slate-400 mb-4">Current Resident: Lady Blackwood</p>
+                        <span class="px-2 py-1 bg-indigo-900/30 text-indigo-400 text-xs rounded border border-indigo-800">UNFINISHED BUSINESS PENDING</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+            <section>
+                <h2 class="text-3xl font-bold mb-8 border-l-4 border-indigo-600 pl-4 uppercase tracking-wider">Schedule a Manifestation</h2>
+                <form class="space-y-6 bg-slate-900/50 p-8 rounded-lg border border-slate-800">
+                    <div>
+                        <label class="block text-sm font-bold mb-2 uppercase tracking-tighter">Target Location</label>
+                        <input type="text" placeholder="e.g. Victorian Manor, Dusty Library..." class="w-full bg-slate-950 border border-slate-700 p-3 rounded focus:outline-none focus:border-indigo-500">
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-bold mb-2 uppercase tracking-tighter">Manifestation Style</label>
+                            <select class="w-full bg-slate-950 border border-slate-700 p-3 rounded focus:outline-none focus:border-indigo-500">
+                                <option>Cold Spot</option>
+                                <option>Shadow Figure</option>
+                                <option>Auditory Echo</option>
+                                <option>Poltergeist Interaction</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2 uppercase tracking-tighter">Duration</label>
+                            <input type="text" placeholder="e.g. 1 Century" class="w-full bg-slate-950 border border-slate-700 p-3 rounded focus:outline-none focus:border-indigo-500">
+                        </div>
+                    </div>
+                    <button class="w-full bg-indigo-700 hover:bg-indigo-600 text-white font-bold py-4 rounded transition-colors uppercase tracking-widest">Submit Haunting Request</button>
+                </form>
+            </section>
+
+            <section>
+                <h2 class="text-3xl font-bold mb-8 border-l-4 border-indigo-600 pl-4 uppercase tracking-wider">Afterlife Literature</h2>
+                <div class="space-y-6">
+                    <div class="flex gap-4 group cursor-pointer">
+                        <img src="https://images.pexels.com/photos/31376312/pexels-photo-31376312.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-24 h-32 object-cover rounded shadow-lg group-hover:scale-105 transition-transform">
+                        <div>
+                            <h3 class="text-xl font-bold text-indigo-300">The Liminal Bridge</h3>
+                            <p class="text-sm italic text-slate-400">By Aris Thorne</p>
+                            <p class="text-slate-500 text-sm mt-2">A guide to crossing the threshold without losing one's essence.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 group cursor-pointer">
+                        <img src="https://images.pexels.com/photos/31376648/pexels-photo-31376648.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-24 h-32 object-cover rounded shadow-lg group-hover:scale-105 transition-transform">
+                        <div>
+                            <h3 class="text-xl font-bold text-indigo-300">Whispers of the Void</h3>
+                            <p class="text-sm italic text-slate-400">By Julian Black</p>
+                            <p class="text-slate-500 text-sm mt-2">The complete collection of memoirs from the silent era of the beyond.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 group cursor-pointer">
+                        <img src="https://images.pexels.com/photos/31376643/pexels-photo-31376643.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-24 h-32 object-cover rounded shadow-lg group-hover:scale-105 transition-transform">
+                        <div>
+                            <h3 class="text-xl font-bold text-indigo-300">Architectures of Regret</h3>
+                            <p class="text-sm italic text-slate-400">By M. Sterling</p>
+                            <p class="text-slate-500 text-sm mt-2">How unfinished business constructs the physical landscapes of the deceased.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section class="mt-20 p-12 bg-indigo-900/10 border border-indigo-900/30 rounded-3xl text-center">
+            <img src="https://images.pexels.com/photos/31376339/pexels-photo-31376339.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-24 h-24 mx-auto rounded-full object-cover mb-6 border-2 border-indigo-500">
+            <h2 class="text-3xl font-bold mb-4 italic">"The living only see what we allow."</h2>
+            <p class="text-slate-400 max-w-2xl mx-auto italic">Browse our full library of haunting techniques, from subtle draft-creation to complex electrical manipulation. Registration required for poltergeist privileges.</p>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-slate-900 py-12 mt-20">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="nav-font text-slate-600 text-sm tracking-widest uppercase mb-4">&copy; 1824-2024 The Afterlife Ledger Repository</p>
+            <div class="flex justify-center space-x-6 text-slate-500 text-xs">
+                <a href="#" class="hover:text-indigo-400">Ethereal Protocols</a>
+                <a href="#" class="hover:text-indigo-400">Sanctity of Silence</a>
+                <a href="#" class="hover:text-indigo-400">Void Assistance</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
