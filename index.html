@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Eternal Archive | Digital Repository for the Departed</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Spectral:ital,wght@0,300;0,600;1,300&display=swap');
+        body { font-family: 'Spectral', serif; background-color: #0a0a0c; color: #d1d1d1; }
+        .font-cinzel { font-family: 'Cinzel', serif; }
+        .ethereal-gradient { background: linear-gradient(to bottom, rgba(10,10,12,0.8), rgba(26,26,30,0.9)); }
+        .ghostly-border { border: 1px solid rgba(255,255,255,0.1); transition: all 0.5s ease; }
+        .ghostly-border:hover { border-color: rgba(255,255,255,0.4); box-shadow: 0 0 15px rgba(255,255,255,0.05); }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="font-cinzel text-2xl tracking-widest text-white">ETERNAL ARCHIVE</a>
+            <div class="space-x-8 text-sm uppercase tracking-tighter">
+                <a href="index.html" class="hover:text-white transition-colors border-b border-white">Nexus</a>
+                <a href="memoirs.html" class="hover:text-white transition-colors">Memoirs</a>
+                <a href="hauntings.html" class="hover:text-white transition-colors">Hauntings</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <img src="https://images.pexels.com/photos/4398226/pexels-photo-4398226.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="The Void" class="absolute w-full h-full object-cover opacity-40 scale-105">
+        <div class="relative z-10 text-center px-4">
+            <h1 class="font-cinzel text-5xl md:text-7xl mb-6 tracking-tighter text-white animate-pulse">Bridge the Great Divide</h1>
+            <p class="max-w-2xl mx-auto text-lg md:text-xl text-gray-400 italic">"The digital sanctuary for unfinished business, spectral literature, and the memories that refuse to fade."</p>
+            <div class="mt-10 space-x-4">
+                <a href="memoirs.html" class="inline-block px-8 py-3 bg-white text-black font-cinzel text-sm tracking-widest hover:bg-gray-200 transition-all">Submit Memoir</a>
+                <a href="hauntings.html" class="inline-block px-8 py-3 border border-white/30 text-white font-cinzel text-sm tracking-widest hover:bg-white/10 transition-all">Organize Haunting</a>
+            </div>
+        </div>
+        <div class="absolute bottom-0 w-full h-32 bg-gradient-to-t from-[#0a0a0c] to-transparent"></div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-24">
+        
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-32">
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-6 h-80 ghostly-border">
+                    <img src="https://images.pexels.com/photos/31376312/pexels-photo-31376312.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Memoirs" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700">
+                </div>
+                <h3 class="font-cinzel text-xl text-white mb-2">The Great Library</h3>
+                <p class="text-gray-500">Browse the most famous literature authored post-mortem. Tales from the veil that transcend the physical plane.</p>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-6 h-80 ghostly-border">
+                    <img src="https://images.pexels.com/photos/35719475/pexels-photo-35719475.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Hauntings" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700">
+                </div>
+                <h3 class="font-cinzel text-xl text-white mb-2">Spectral Logistics</h3>
+                <p class="text-gray-500">A sophisticated dashboard for spirits to organize visitations, manifestations, and unfinished business timelines.</p>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-6 h-80 ghostly-border">
+                    <img src="https://images.pexels.com/photos/13061420/pexels-photo-13061420.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Ancestors" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700">
+                </div>
+                <h3 class="font-cinzel text-xl text-white mb-2">Legacy Echoes</h3>
+                <p class="text-gray-500">Ensure your final words reach the right frequency. Encrypted messages for the living, delivered across time.</p>
+            </div>
+        </section>
+
+        <section class="bg-zinc-900/40 p-12 ghostly-border">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-1">
+                    <h2 class="font-cinzel text-3xl text-white mb-6">Current Manifestation Trends</h2>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-4 border-b border-white/5 pb-2">
+                            <span class="text-white/20 font-cinzel text-2xl">01</span>
+                            <span class="text-gray-300">Gothic Estate Hauntings (Surging in popularity)</span>
+                        </li>
+                        <li class="flex items-center gap-4 border-b border-white/5 pb-2">
+                            <span class="text-white/20 font-cinzel text-2xl">02</span>
+                            <span class="text-gray-300">Digital Artifact Glitching</span>
+                        </li>
+                        <li class="flex items-center gap-4 border-b border-white/5 pb-2">
+                            <span class="text-white/20 font-cinzel text-2xl">03</span>
+                            <span class="text-gray-300">Scent-based Apparitions (Lavender/Old Books)</span>
+                        </li>
+                    </ul>
+                    <button class="mt-8 text-white font-cinzel text-sm border-b border-white pb-1 hover:text-gray-400 transition-colors">VIEW ALL ANALYTICS</button>
+                </div>
+                <div class="flex-1 w-full h-96 overflow-hidden">
+                    <img src="https://images.pexels.com/photos/31376648/pexels-photo-31376648.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full h-full object-cover opacity-60 hover:opacity-100 transition-opacity" alt="Spectral data">
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-32 text-center">
+            <h2 class="font-cinzel text-4xl text-white mb-12">Featured Post-Life Memoirs</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <img src="https://images.pexels.com/photos/31376643/pexels-photo-31376643.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full h-48 object-cover grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all cursor-pointer">
+                <img src="https://images.pexels.com/photos/33705332/pexels-photo-33705332.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full h-48 object-cover grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all cursor-pointer">
+                <img src="https://images.pexels.com/photos/31376339/pexels-photo-31376339.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full h-48 object-cover grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all cursor-pointer">
+                <img src="https://images.pexels.com/photos/31376312/pexels-photo-31376312.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full h-48 object-cover grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all cursor-pointer">
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-white/10 py-12 px-6 bg-black text-center">
+        <div class="font-cinzel text-xl text-white/50 mb-4 tracking-widest uppercase">The Eternal Archive</div>
+        <p class="text-xs text-gray-600 mb-8 uppercase tracking-widest">Est. Since the First Breath | For the Echoes of the Last</p>
+        <div class="flex justify-center space-x-6 text-xs text-gray-400">
+            <a href="#" class="hover:text-white">Spectral Privacy Policy</a>
+            <a href="#" class="hover:text-white">Void Terms</a>
+            <a href="#" class="hover:text-white">Contact Medium</a>
+        </div>
+        <div class="mt-8 text-[10px] text-gray-800 italic">
+            &copy; 2024-Infinity Eternal Archive. All rights preserved in stardust.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
