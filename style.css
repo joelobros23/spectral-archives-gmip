@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@300;500&family=Playfair+Display:ital,wght@0,400;0,900;1,400&display=swap');
+
+:root {
+    --void-black: #050505;
+    --spectral-teal: #7de8d1;
+    --ghost-white: #e0e7ff;
+    --ectoplasm: rgba(125, 232, 209, 0.15);
+    --soul-shadow: 0 0 25px rgba(125, 232, 209, 0.3);
+    --parchment: #d9d4cc;
+}
+
+body {
+    background-color: var(--void-black);
+    color: var(--ghost-white);
+    font-family: 'EB Garamond', serif;
+    overflow-x: hidden;
+    cursor: crosshair;
+}
+
+.spectral-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background: radial-gradient(circle at 50% 50%, transparent 0%, rgba(5, 5, 5, 0.8) 100%);
+    z-index: 50;
+}
+
+.scanline {
+    width: 100%;
+    height: 100px;
+    z-index: 100;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(125, 232, 209, 0.05) 50%, rgba(0, 0, 0, 0) 100%);
+    opacity: 0.1;
+    position: fixed;
+    bottom: 100%;
+    animation: scanline 8s linear infinite;
+}
+
+@keyframes scanline {
+    0% { bottom: 100%; }
+    100% { bottom: -100px; }
+}
+
+h1, h2, h3, .font-display {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: -0.02em;
+}
+
+.digital-monolith {
+    font-family: 'JetBrains Mono', monospace;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    color: var(--spectral-teal);
+    text-shadow: 0 0 10px var(--spectral-teal);
+}
+
+.memoir-card {
+    background: rgba(15, 15, 15, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(125, 232, 209, 0.2);
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.memoir-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(from 180deg at 50% 50%, transparent 0%, var(--ectoplasm) 25%, transparent 50%);
+    animation: rotate 10s linear infinite;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.memoir-card:hover {
+    border-color: var(--spectral-teal);
+    box-shadow: var(--soul-shadow);
+    transform: translateY(-5px);
+}
+
+.memoir-card:hover::before {
+    opacity: 1;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.unfinished-business-list {
+    mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+}
+
+.haunting-meter {
+    height: 2px;
+    background: #1a1a1a;
+    width: 100%;
+    position: relative;
+}
+
+.haunting-meter-fill {
+    height: 100%;
+    background: var(--spectral-teal);
+    box-shadow: 0 0 15px var(--spectral-teal);
+    transition: width 1.5s ease-in-out;
+}
+
+.ink-bleed {
+    filter: url(#ink-distortion);
+}
+
+.afterlife-scroll::-webkit-scrollbar {
+    width: 3px;
+}
+
+.afterlife-scroll::-webkit-scrollbar-track {
+    background: var(--void-black);
+}
+
+.afterlife-scroll::-webkit-scrollbar-thumb {
+    background: rgba(125, 232, 209, 0.3);
+}
+
+.glitch-text:hover {
+    animation: glitch 0.3s cubic-bezier(.25,.46,.45,.94) both infinite;
+}
+
+@keyframes glitch {
+    0% { transform: translate(0); }
+    20% { transform: translate(-2px, 2px); }
+    40% { transform: translate(-2px, -2px); }
+    60% { transform: translate(2px, 2px); }
+    80% { transform: translate(2px, -2px); }
+    100% { transform: translate(0); }
+}
+
+.ghostly-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+.epitaph-input {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(224, 231, 255, 0.2);
+    color: var(--ghost-white);
+    padding: 10px 0;
+    width: 100%;
+    outline: none;
+    transition: border-color 0.4s ease;
+}
+
+.epitaph-input:focus {
+    border-color: var(--spectral-teal);
+}
+
+.faded-memory {
+    opacity: 0.4;
+    filter: grayscale(1);
+    transition: all 0.8s ease;
+}
+
+.faded-memory:hover {
+    opacity: 1;
+    filter: grayscale(0);
+}
+
+.portal-border {
+    position: relative;
+    padding: 20px;
+}
+
+.portal-border::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 1px solid transparent;
+    background: linear-gradient(45deg, var(--spectral-teal), transparent, var(--spectral-teal)) border-box;
+    mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+.lit-category {
+    font-style: italic;
+    color: var(--parchment);
+    opacity: 0.7;
+    border-left: 1px solid var(--parchment);
+    padding-left: 1rem;
+}
+
+[data-tippy-root] {
+    filter: drop-shadow(0 0 10px var(--ectoplasm));
+}
+
+.ethereal-blur {
+    backdrop-filter: blur(8px) saturate(50%);
+    background: rgba(5, 5, 5, 0.6);
+}
+
+@media (max-width: 768px) {
+    .spectral-overlay {
+        background: radial-gradient(circle at 50% 50%, transparent 20%, rgba(5, 5, 5, 0.9) 100%);
+    }
+}
+
+::selection {
+    background: var(--spectral-teal);
+    color: var(--void-black);
+}
