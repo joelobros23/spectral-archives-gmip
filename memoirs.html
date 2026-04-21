@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Eternal Memoirs | Etheric Archive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400;700&display=swap');
+        body { font-family: 'Crimson Text', serif; }
+        h1, h2, h3, .nav-font { font-family: 'Cinzel', serif; }
+        .sepia-filter { filter: sepia(0.6) grayscale(0.4) contrast(1.1); }
+        .ghost-fade { background: linear-gradient(to bottom, transparent, rgba(9, 9, 11, 0.9)); }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-300">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-zinc-950/90 border-b border-zinc-800 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-widest text-zinc-100 nav-font">ETHERIC ARCHIVE</div>
+            <div class="space-x-8 nav-font text-sm tracking-widest">
+                <a href="index.html" class="hover:text-white transition-colors">Threshold</a>
+                <a href="memoirs.html" class="hover:text-white transition-colors border-b border-zinc-400">Memoirs</a>
+                <a href="hauntings.html" class="hover:text-white transition-colors">Hauntings</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-[60vh] flex items-center justify-center overflow-hidden">
+        <img src="https://images.pexels.com/photos/13061420/pexels-photo-13061420.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Ancient Library" class="absolute inset-0 w-full h-full object-cover opacity-40 sepia-filter">
+        <div class="absolute inset-0 ghost-fade"></div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-5xl md:text-7xl mb-4 text-zinc-100">The Great Repository</h1>
+            <p class="text-xl italic text-zinc-400 max-w-2xl mx-auto">Where every soul's final chapter is preserved in ink and ectoplasm.</p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-20">
+        <!-- Search & Filter -->
+        <div class="flex flex-col md:flex-row justify-between items-center mb-16 border-b border-zinc-800 pb-8 gap-4">
+            <h2 class="text-3xl text-zinc-100">Featured Manuscripts</h2>
+            <div class="flex gap-4">
+                <input type="text" placeholder="Search by name or era..." class="bg-zinc-900 border border-zinc-700 px-4 py-2 focus:outline-none focus:border-zinc-500 rounded">
+                <select class="bg-zinc-900 border border-zinc-700 px-4 py-2 focus:outline-none focus:border-zinc-500 rounded">
+                    <option>All Centuries</option>
+                    <option>Victorian Era</option>
+                    <option>Modern Regrets</option>
+                    <option>Ancient Sorrows</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Memoirs Grid -->
+        <div class="grid md:grid-cols-3 gap-12">
+            <!-- Memoir 1 -->
+            <article class="group cursor-pointer">
+                <div class="relative aspect-[3/4] overflow-hidden mb-6 border border-zinc-800">
+                    <img src="https://images.pexels.com/photos/4398226/pexels-photo-4398226.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-colors"></div>
+                </div>
+                <h3 class="text-xl text-zinc-100 mb-2 group-hover:text-zinc-400 transition-colors">The Unspoken Vow</h3>
+                <p class="text-sm uppercase tracking-widest text-zinc-500 mb-4">Lady Arabella Finch (1842-1888)</p>
+                <p class="italic text-zinc-400">"The letter remained beneath the floorboard for forty years, its seal unbroken, its message of forgiveness rotting alongside my physical form..."</p>
+                <div class="mt-4 flex gap-2">
+                    <span class="text-xs px-2 py-1 bg-zinc-900 border border-zinc-800">Romance</span>
+                    <span class="text-xs px-2 py-1 bg-zinc-900 border border-zinc-800">Betrayal</span>
+                </div>
+            </article>
+
+            <!-- Memoir 2 -->
+            <article class="group cursor-pointer">
+                <div class="relative aspect-[3/4] overflow-hidden mb-6 border border-zinc-800">
+                    <img src="https://images.pexels.com/photos/31376339/pexels-photo-31376339.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-colors"></div>
+                </div>
+                <h3 class="text-xl text-zinc-100 mb-2 group-hover:text-zinc-400 transition-colors">Static in the Wires</h3>
+                <p class="text-sm uppercase tracking-widest text-zinc-500 mb-4">The Radio Operator (1920-1944)</p>
+                <p class="italic text-zinc-400">"There are frequencies that only open when the heart stops beating. I have been broadcasting from the void for decades..."</p>
+                <div class="mt-4 flex gap-2">
+                    <span class="text-xs px-2 py-1 bg-zinc-900 border border-zinc-800">Mystery</span>
+                    <span class="text-xs px-2 py-1 bg-zinc-900 border border-zinc-800">The Void</span>
+                </div>
+            </article>
+
+            <!-- Memoir 3 -->
+            <article class="group cursor-pointer">
+                <div class="relative aspect-[3/4] overflow-hidden mb-6 border border-zinc-800">
+                    <img src="https://images.pexels.com/photos/31376648/pexels-photo-31376648.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-colors"></div>
+                </div>
+                <h3 class="text-xl text-zinc-100 mb-2 group-hover:text-zinc-400 transition-colors">Architect of Shadows</h3>
+                <p class="text-sm uppercase tracking-widest text-zinc-500 mb-4">Julian Thorne (1975-2021)</p>
+                <p class="italic text-zinc-400">"I built skyscrapers meant to touch the clouds, but in death, I realized I was only constructing my own labyrinth."</p>
+                <div class="mt-4 flex gap-2">
+                    <span class="text-xs px-2 py-1 bg-zinc-900 border border-zinc-800">Philosophy</span>
+                    <span class="text-xs px-2 py-1 bg-zinc-900 border border-zinc-800">Legacy</span>
+                </div>
+            </article>
+        </div>
+
+        <!-- Submission Call to Action -->
+        <section class="mt-32 p-12 bg-zinc-900 border border-zinc-800 relative overflow-hidden">
+            <div class="relative z-10 text-center">
+                <h2 class="text-4xl mb-6">Write Your Eternal Page</h2>
+                <p class="text-lg text-zinc-400 mb-8 max-w-xl mx-auto">Is your unfinished business weighing you down? Transcribe your memoirs to our spectral archive and find peace in the publication of your secrets.</p>
+                <button class="bg-zinc-100 text-zinc-950 px-10 py-3 uppercase tracking-widest text-sm font-bold hover:bg-white transition-colors">Start Transcribing</button>
+            </div>
+            <img src="https://images.pexels.com/photos/31376312/pexels-photo-31376312.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="absolute right-0 top-0 h-full w-1/3 object-cover opacity-10 grayscale pointer-events-none">
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-800 py-12 bg-black">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center opacity-60">
+            <p>&copy; 2024 Etheric Archive. All souls reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0 nav-font text-xs">
+                <a href="#" class="hover:text-white">Silence Protocol</a>
+                <a href="#" class="hover:text-white">Liminal Terms</a>
+                <a href="#" class="hover:text-white">Contact Medium</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
